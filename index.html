@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Нотатки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 Мої нотатки</h1>
+
+    <div class="form">
+      <input type="text" id="title" placeholder="Заголовок">
+      <textarea id="content" placeholder="Текст нотатки"></textarea>
+      <button onclick="addNote()">Додати</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Пошук..." oninput="searchNotes()">
+
+    <div id="notes"></div>
+
+    <div class="quote">
+      <h3>💡 Випадкова цитата:</h3>
+      <p id="quoteText">Завантаження...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
